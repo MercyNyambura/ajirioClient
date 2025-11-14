@@ -72,7 +72,8 @@
           "options": {
             "polyfills": [
               "zone.js",
-              "zone.js/testing"
+              "zone.js/testing",
+              "@angular/localize/init"
             ],
             "tsConfig": "tsconfig.spec.json",
             "assets": [
@@ -83,6 +84,9 @@
             ],
             "styles": [
               "src/styles.css"
+            ],
+            "scripts": [
+              
             ]
           }
         }
