@@ -12,7 +12,6 @@ export class LandingPageComponent implements OnInit {
     { title: 'Social Media Manager', employer: 'BrandBuzz', pay: '$25/hr', location: 'Nairobi' },
     { title: 'Web Developer (Junior)', employer: 'TechWave', pay: '$20/hr', location: 'Hybrid' },
   ];
-
   trustedByLogos = [
     'assets/logos/company1.png',
     'assets/logos/company2.png',

@@ -34,16 +34,14 @@ export class ChatRoomComponent implements OnInit, OnDestroy {
     this.sub = this.chat.onMessage().subscribe((payload: SocketMessage) => {
       if (payload.chatId === this.chatId) {
         this.messages.push(payload.message);
-        // scroll logic can be added in template via ViewChild
+        
       }
     });
   }
 
   send() {
     if (!this.text.trim()) return;
-    // For private messaging we need receiverId. Backend may infer from chat participants.
-    // We'll send senderId and let server persist & broadcast.
-    const receiverId = ''; // optional if server infers from chat
+    const receiverId = ''; 
     this.chat.sendPrivateMessage(this.chatId, this.me._id, receiverId, this.text);
     // optimistic UI
     this.messages.push({

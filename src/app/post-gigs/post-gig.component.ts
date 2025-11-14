@@ -19,7 +19,6 @@ export class PostGigComponent {
     location: '',
     duration: ''
   };
-
   submitGig() {
     console.log('Gig posted successfully!', this.gig);
     alert(`Gig "${this.gig.title}" has been posted!`);

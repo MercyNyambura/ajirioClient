@@ -14,7 +14,6 @@ export const routes: Routes = [
   { path: 'chat/:_id', component: ChatRoomComponent },
 
 ];
-
 @NgModule({
   imports: [RouterModule.forRoot(routes)],
   exports: [RouterModule]

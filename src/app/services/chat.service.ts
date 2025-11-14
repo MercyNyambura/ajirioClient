@@ -44,7 +44,6 @@ export class ChatService {
       console.error('Socket connection error', err);
     });
   }
-
   disconnect() {
     if (this.socket) this.socket.disconnect();
   }

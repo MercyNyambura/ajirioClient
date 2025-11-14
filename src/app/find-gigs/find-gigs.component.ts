@@ -1,5 +1,4 @@
 import { Component, OnInit } from '@angular/core';
-
 @Component({
   selector: 'app-find-gigs',
   templateUrl: './find-gigs.component.html',
@@ -13,6 +12,5 @@ export class FindGigsComponent implements OnInit {
   ];
 
   constructor() {}
-
   ngOnInit(): void {}
 }

@@ -15,7 +15,6 @@ api.interceptors.request.use(config => {
   } catch {}
   return config;
 });
-
 @Injectable({
   providedIn: 'root'
 })

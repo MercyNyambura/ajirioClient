@@ -21,7 +21,6 @@ export class UsersListComponent implements OnInit {
     // connect socket if not already
     if (this.me) this.chat.connect(this.me._id, this.me.token);
   }
-
   async openChat(otherUser: any) {
     // Create or get chat for [me, otherUser]
     const chat = await this.api.createChat([this.me._id, otherUser._id]);

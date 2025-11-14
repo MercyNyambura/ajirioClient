@@ -1,6 +1,5 @@
 <section class="post-gig">
   <h2>Post a New Gig</h2>
-
   <form (ngSubmit)="submitGig()" #gigForm="ngForm">
     <label>Title</label>
     <input type="text" [(ngModel)]="gig.title" name="title" required />
